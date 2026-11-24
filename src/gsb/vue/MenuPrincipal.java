@@ -31,7 +31,8 @@ public class MenuPrincipal extends JFrame implements ActionListener {
 	protected JMenu mMedecins;
 	protected JMenu mMedicaments;
 
-	JMenu mVisites;
+	protected JMenu mVisites;
+	protected JMenu mVisiteurs;
 
 	/**
 	 * 
@@ -62,21 +63,37 @@ public class MenuPrincipal extends JFrame implements ActionListener {
 		JMenuItem mE1 = new JMenuItem("Consultation Medicament");
 		mE1.addActionListener(this); // installation d'un ecouteur d'action
 		mMedicaments.add(mE1);
-		JMenuItem mE2 = new JMenuItem("Ajout Medicaments");
+		JMenuItem mE2 = new JMenuItem("Ajout Medicament");
 		mE2.addActionListener(this);
 		mMedicaments.add(mE2);
+		JMenuItem mE3 = new JMenuItem("Liste Medicaments");
+		mE3.addActionListener(this);
+		mMedicaments.add(mE3);
+		JMenuItem mE4 = new JMenuItem("Medicaments par famille");
+		mE4.addActionListener(this);
+		mMedicaments.add(mE4);
+
 
 		mVisites = new JMenu("Visites");
 		JMenuItem mA1 = new JMenuItem("Consultation Visite");
-		mE1.addActionListener(this); // installation d'un ecouteur d'action
+		mA1.addActionListener(this); // installation d'un ecouteur d'action
 		mVisites.add(mA1);
 		JMenuItem mA2 = new JMenuItem("Ajout Visite");
 		mA2.addActionListener(this);
 		mVisites.add(mA2);
 
+		mVisiteurs = new JMenu("Visiteurs");
+		JMenuItem mV1 = new JMenuItem("Liste Visiteurs");
+		mV1.addActionListener(this);
+		mVisiteurs.add(mV1);
+		JMenuItem mV2 = new JMenuItem("Ajout Visiteur");
+		mV2.addActionListener(this);
+		mVisiteurs.add(mV2);
+
 		mbar.add(mMedecins);
 		mbar.add(mMedicaments);
 		mbar.add(mVisites);
+		mbar.add(mVisiteurs);
 		setJMenuBar(mbar);
 		this.setVisible(true);
 		this.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
@@ -94,6 +111,24 @@ public class MenuPrincipal extends JFrame implements ActionListener {
 
 			} else if (ChoixOption.equals("Liste Medecins")) {
 				ouvrirFenetre(new JIFMedecinListeDic(this));
+
+			} else if (ChoixOption.equals("Liste Visiteurs")) {
+				ouvrirFenetre(new JIFVisiteurListeCol(this));
+
+			} else if (ChoixOption.equals("Ajout Visiteur")) {
+				ouvrirFenetre(new JIFVisiteurAjout());
+
+			} else if (ChoixOption.equals("Consultation Medicament")) {
+				ouvrirFenetre(new JIFMedicamentsCons());
+
+			} else if (ChoixOption.equals("Liste Medicaments")) {
+				ouvrirFenetre(new JIFMedicamentListDic(this));
+
+			} else if (ChoixOption.equals("Ajout Medicament")) {
+				ouvrirFenetre(new JIFMedicamentsAjout());
+
+			} else if (ChoixOption.equals("Medicaments par famille")) {
+				ouvrirFenetre(new JIFMedicamentFamille());
 			}
 
 		}

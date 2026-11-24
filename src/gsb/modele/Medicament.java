@@ -12,7 +12,7 @@ public class Medicament {
 	protected String codeFamille;
 	protected String libellefamille;
 	
-	public Visiteur (String DepotLegal, String nomCommercial, String Composition,
+	public Medicament(String DepotLegal, String nomCommercial, String Composition,
 			String Effets,String ContreIndication,float PrixEchantillon,String codeFamille,String libellefamille) {
 		this.DepotLegal = DepotLegal;
 		this.nomCommercial = nomCommercial;

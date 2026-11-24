@@ -1,0 +1,9 @@
+# Fichiers compiles par Eclipse (regeneres a chaque build)
+bin/
+*.class
+
+# Connexion a la base (contient l'utilisateur et le mot de passe MySQL)
+src/gsb/modele/dao/ConnexionMySql.java
+
+# Classpath Eclipse (contient le chemin local du pilote MySQL)
+.classpath

@@ -22,6 +22,8 @@ public class Visiteur {
 		this.matricule = matricule;
 		this.nom = nom;
 		this.prenom = prenom;
+		this.login = login;
+		this.mdp = mdp;
 		this.adresse = adresse;
 		this.unelocalite = unelocalite;
 		this.telephone = telephone;
@@ -127,3 +129,5 @@ public class Visiteur {
 	public void setNomUnite(String nomUnite) {
 		this.nomUnite = nomUnite;
 	}
+
+}
